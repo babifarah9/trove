@@ -1,0 +1,12 @@
+test_candidates_unique_and_bounded (__main__.Tests.test_candidates_unique_and_bounded) ... ok
+test_executor_reads_each_slot_once_and_no_future (__main__.Tests.test_executor_reads_each_slot_once_and_no_future) ... ok
+test_missing_link_and_loop (__main__.Tests.test_missing_link_and_loop) ... ok
+test_planner_no_future_realized_and_persistence (__main__.Tests.test_planner_no_future_realized_and_persistence) ... ok
+test_policy_rechecked_after_planning (__main__.Tests.test_policy_rechecked_after_planning) ... ok
+test_reservation_all_or_nothing (__main__.Tests.test_reservation_all_or_nothing) ... ok
+test_search_deadline_and_bruteforce (__main__.Tests.test_search_deadline_and_bruteforce) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

@@ -1,0 +1,10 @@
+ satellites      algorithm  transaction_plus_wait_ms  control_plus_wait_ms
+         32   batch_cached                115.222108             26.489557
+         32   batch_hybrid                123.090829             11.092905
+         32 batch_reactive                115.580936              9.896797
+         32  legacy_cached                121.070268             18.619486
+         48   batch_cached                 80.793198             17.970959
+         48   batch_hybrid                 89.170975             18.261304
+         48 batch_reactive                 90.292485             17.051786
+         48  legacy_cached                244.782150            200.395297
+All admitted probes delivered; batched and legacy cache admission decisions identical.

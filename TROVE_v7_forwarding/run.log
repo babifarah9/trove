@@ -1,0 +1,49 @@
+32 1 legacy_cached
+32 1 batch_cached
+32 1 batch_hybrid
+32 1 batch_reactive
+32 2 batch_cached
+32 2 batch_hybrid
+32 2 batch_reactive
+32 2 legacy_cached
+32 3 batch_hybrid
+32 3 batch_reactive
+32 3 legacy_cached
+32 3 batch_cached
+32 4 batch_reactive
+32 4 legacy_cached
+32 4 batch_cached
+32 4 batch_hybrid
+32 5 legacy_cached
+32 5 batch_cached
+32 5 batch_hybrid
+32 5 batch_reactive
+48 1 legacy_cached
+48 1 batch_cached
+48 1 batch_hybrid
+48 1 batch_reactive
+48 2 batch_cached
+48 2 batch_hybrid
+48 2 batch_reactive
+48 2 legacy_cached
+48 3 batch_hybrid
+48 3 batch_reactive
+48 3 legacy_cached
+48 3 batch_cached
+48 4 batch_reactive
+48 4 legacy_cached
+48 4 batch_cached
+48 4 batch_hybrid
+48 5 legacy_cached
+48 5 batch_cached
+48 5 batch_hybrid
+48 5 batch_reactive
+ satellites      algorithm  offers  admitted  delivered  on_time  fallbacks  p99_decision_ms  p99_control_ms  p99_transaction_ms  median_transaction_ms  p99_probe_ms
+         32   batch_cached     360       205        205      198          0         0.061469        4.170448          115.221463              55.692119    112.853518
+         32   batch_hybrid     360       220        220      205        159         0.294473        9.058640          123.090013              57.515194    119.070122
+         32 batch_reactive     360       220        220      207          0         0.998410        9.896797          115.580936              58.018075    111.282123
+         32  legacy_cached     360       205        205      188          0         0.083010       18.251966          121.069371              60.612105    114.793557
+         48   batch_cached     360       284        284      264          0         0.066071        4.532753           80.792179              48.614107     76.857993
+         48   batch_hybrid     360       298        298      272         84         0.768948       15.459661           89.170237              51.395018     83.921939
+         48 batch_reactive     360       298        298      266          0         0.756899       17.051786           90.292485              53.459570     82.162134
+         48  legacy_cached     360       284        284      237          0         0.082181      200.394176          244.781029              60.011921    234.327112

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite it using the metadata below."
+title: "TROVE: Time-Expanded Robust Optimization with Causal Verified Execution for Dynamic 5G/6G Non-Terrestrial Networks"
+type: software
+authors:
+  - family-names: "Abi-Farah"
+    given-names: "Bassem"
+version: "7.0.0"
+keywords:
+  - non-terrestrial networks
+  - LEO routing
+  - robust optimization
+  - time-expanded networks
+  - causal execution

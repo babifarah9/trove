@@ -1,0 +1,25 @@
+32 1 cached
+32 1 reactive
+32 2 cached
+32 2 reactive
+32 3 cached
+32 3 reactive
+32 4 cached
+32 4 reactive
+32 5 cached
+32 5 reactive
+48 1 cached
+48 1 reactive
+48 2 cached
+48 2 reactive
+48 3 cached
+48 3 reactive
+48 4 cached
+48 4 reactive
+48 5 cached
+48 5 reactive
+ satellites algorithm  offers  admitted  delivered  on_time  p99_decision_ms  p99_control_ms  p99_transaction_ms  median_transaction_ms  p99_probe_ms
+         32    cached     360       205        205      188         0.080444       16.819769          119.399659              61.038338    113.401606
+         32  reactive     360       220        220      202         0.451486       13.515265          113.326289              60.695169    104.466495
+         48    cached     360       284        284      238         0.130826      223.541212          277.237210              57.413159    116.274799
+         48  reactive     360       298        298      251         0.740773       85.490098          142.119003              59.886083     81.668666

@@ -1,0 +1,38 @@
+{
+  "early_observed": {
+    "adaptive": {
+      "worst_objective": 6,
+      "guaranteed_delivered": 2,
+      "states_explored": 55
+    },
+    "static": {
+      "worst_objective": 200,
+      "guaranteed_delivered": 0,
+      "states_explored": 13
+    }
+  },
+  "late_observed": {
+    "adaptive": {
+      "worst_objective": 105,
+      "guaranteed_delivered": 1,
+      "states_explored": 71
+    },
+    "static": {
+      "worst_objective": 200,
+      "guaranteed_delivered": 0,
+      "states_explored": 37
+    }
+  },
+  "both_paths_can_fail": {
+    "adaptive": {
+      "worst_objective": 200,
+      "guaranteed_delivered": 0,
+      "states_explored": 63
+    },
+    "static": {
+      "worst_objective": 200,
+      "guaranteed_delivered": 0,
+      "states_explored": 13
+    }
+  }
+}

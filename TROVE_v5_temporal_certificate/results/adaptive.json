@@ -1,0 +1,280 @@
+{
+  "early_observed": {
+    "adaptive": {
+      "worst_objective": 6,
+      "guaranteed_delivered": 2,
+      "states_explored": 55,
+      "traces": [
+        {
+          "scenario": 0,
+          "states": [
+            [
+              "s",
+              "s"
+            ],
+            [
+              "s",
+              "s"
+            ],
+            [
+              "a",
+              "a"
+            ],
+            [
+              "d",
+              "d"
+            ]
+          ],
+          "delivered": 2,
+          "objective": 6
+        },
+        {
+          "scenario": 1,
+          "states": [
+            [
+              "s",
+              "s"
+            ],
+            [
+              "s",
+              "s"
+            ],
+            [
+              "b",
+              "b"
+            ],
+            [
+              "d",
+              "d"
+            ]
+          ],
+          "delivered": 2,
+          "objective": 6
+        }
+      ]
+    },
+    "static": {
+      "worst_objective": 200,
+      "guaranteed_delivered": 0,
+      "states_explored": 13,
+      "traces": [
+        {
+          "scenario": 0,
+          "states": [
+            [
+              "s",
+              "s"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ]
+          ],
+          "delivered": 0,
+          "objective": 200
+        }
+      ]
+    }
+  },
+  "late_observed": {
+    "adaptive": {
+      "worst_objective": 105,
+      "guaranteed_delivered": 1,
+      "states_explored": 71,
+      "traces": [
+        {
+          "scenario": 0,
+          "states": [
+            [
+              "s",
+              "s"
+            ],
+            [
+              "s",
+              "s"
+            ],
+            [
+              "a",
+              "b"
+            ],
+            [
+              "d",
+              "DROP"
+            ]
+          ],
+          "delivered": 1,
+          "objective": 105
+        },
+        {
+          "scenario": 1,
+          "states": [
+            [
+              "s",
+              "s"
+            ],
+            [
+              "s",
+              "s"
+            ],
+            [
+              "a",
+              "b"
+            ],
+            [
+              "DROP",
+              "d"
+            ]
+          ],
+          "delivered": 1,
+          "objective": 105
+        }
+      ]
+    },
+    "static": {
+      "worst_objective": 200,
+      "guaranteed_delivered": 0,
+      "states_explored": 37,
+      "traces": [
+        {
+          "scenario": 0,
+          "states": [
+            [
+              "s",
+              "s"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ]
+          ],
+          "delivered": 0,
+          "objective": 200
+        }
+      ]
+    }
+  },
+  "both_paths_can_fail": {
+    "adaptive": {
+      "worst_objective": 200,
+      "guaranteed_delivered": 0,
+      "states_explored": 63,
+      "traces": [
+        {
+          "scenario": 0,
+          "states": [
+            [
+              "s",
+              "s"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ]
+          ],
+          "delivered": 0,
+          "objective": 200
+        },
+        {
+          "scenario": 1,
+          "states": [
+            [
+              "s",
+              "s"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ]
+          ],
+          "delivered": 0,
+          "objective": 200
+        },
+        {
+          "scenario": 2,
+          "states": [
+            [
+              "s",
+              "s"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ]
+          ],
+          "delivered": 0,
+          "objective": 200
+        }
+      ]
+    },
+    "static": {
+      "worst_objective": 200,
+      "guaranteed_delivered": 0,
+      "states_explored": 13,
+      "traces": [
+        {
+          "scenario": 0,
+          "states": [
+            [
+              "s",
+              "s"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ],
+            [
+              "DROP",
+              "DROP"
+            ]
+          ],
+          "delivered": 0,
+          "objective": 200
+        }
+      ]
+    }
+  }
+}

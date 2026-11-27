@@ -1,0 +1,50 @@
+{
+  "exact": {
+    "objective": 5.101333333333333,
+    "dual_bound": 5.101333333333969,
+    "solver_gap": 0.0,
+    "status": 0,
+    "exact_ms": 0.99763,
+    "admitted": 2,
+    "variables": 9,
+    "constraints": 17,
+    "waits": 0
+  },
+  "cached": {
+    "cache_objective": 5002.100333333334,
+    "cache_admitted": 1,
+    "cache_gen_ms": 0.317227,
+    "cache_select_ms": 0.038376
+  },
+  "paths": {
+    "0": [
+      [
+        0,
+        "s",
+        "b"
+      ],
+      [
+        1,
+        "b",
+        "c"
+      ],
+      [
+        2,
+        "c",
+        "d"
+      ]
+    ],
+    "1": [
+      [
+        0,
+        "s",
+        "a"
+      ],
+      [
+        1,
+        "a",
+        "d"
+      ]
+    ]
+  }
+}

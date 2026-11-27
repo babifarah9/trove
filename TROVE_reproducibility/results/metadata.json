@@ -1,0 +1,13 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "psutil": "7.2.2",
+  "workers": 4,
+  "timing_warning": "Parallel execution; timings host-specific and subject to contention. Original simulator has deadline and future-state caveats.",
+  "milp_proxy": "48 satellites, 6 planes, 8 devices, 4 gateways, 6 slots, sigma=.15, K=4; newly chosen configuration, not historical recovery.",
+  "script_sha256": "b2fc935424d819af9222ea7599821bc3c4069de167fbb2b22c463e2e4aa4353f",
+  "task_count": 70
+}

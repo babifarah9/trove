@@ -1,0 +1,16 @@
+experiment,sigma,baseline,n,difference_pp,ci95_halfwidth_pp
+uncertainty,0.0,Reactive,5,8.125,1.6232041151305745
+uncertainty,0.0,Predictive-Replan,5,0.0,0.0
+uncertainty,0.0,R-Cache,5,0.0,0.0
+uncertainty,0.2,Reactive,5,8.75,1.7352781907486206
+uncertainty,0.2,Predictive-Replan,5,0.0,1.371857864195442
+uncertainty,0.2,R-Cache,5,0.625,1.0626365322785245
+uncertainty,0.3,Reactive,5,9.6875,3.1879095968355737
+uncertainty,0.3,Predictive-Replan,5,0.0,1.371857864195442
+uncertainty,0.3,R-Cache,5,1.875,2.1252730645570486
+capacity_stress,0.2,Reactive,5,3.75,1.86592842820311
+capacity_stress,0.2,Predictive-Replan,5,-2.1875,0.8116020575652872
+capacity_stress,0.2,R-Cache,5,3.90625,3.564191282324145
+scale,0.2,Reactive,3,4.6875,0.0
+scale,0.2,Predictive-Replan,3,-0.5208333333333333,2.2409649634111783
+scale,0.2,R-Cache,3,2.604166666666667,2.240964963411178
